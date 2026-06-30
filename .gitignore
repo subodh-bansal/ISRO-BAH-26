@@ -1,0 +1,12 @@
+#these files are excluded
+*.tif
+*.tiff
+*.img
+*.zip
+*.log
+
+
+#IDE/System files
+.vscode
+__pycache__/
+.DS_Storech2_sar_ncxl_20241005t072137635_d_cp_d18/
