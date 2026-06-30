@@ -91,8 +91,8 @@ def generate_raytraced_psr(dem_path, output_mask_path):
 
 # --- Execution ---
 if __name__ == "__main__":
-    INPUT_DEM = "F2_Standardized_DEM.tif" 
-    OUTPUT_MASK = "F2_True_PSR_Mask.tif"
+    INPUT_DEM = "LM7_final_adj_5mpp_surf.tif" 
+    OUTPUT_MASK = "Macro_Soth_Pole_PSR_Mask.tiff"
     
     if os.path.exists(INPUT_DEM):
         generate_raytraced_psr(INPUT_DEM, OUTPUT_MASK)
